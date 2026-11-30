@@ -11,7 +11,7 @@ img_height: 900
 img_caption: A cyclist approaching a pedestrian in a real recording from the 200-degree fisheye camera. Detections are projected to the ground plane with the system's fisheye model, and the bikeped decision pipeline, run with its deployed settings, raises the alert 1.8 s before the closest approach.
 thumb: assets/img/project_thumbnails/bikeped.webp
 og_image: assets/img/og/bikeped.jpg
-importance: 3
+importance: 7
 category: urban ai
 topic: urban safety
 github: https://github.com/mkturkcan/bikeped
@@ -49,6 +49,9 @@ keywords:
   - Conformance testing
 ---
 
-bikeped is a real-time pedestrian and cyclist safety system built around wide-angle perception, edge inference, and reproducible scenario testing for urban intersections.
+`bikeped` is a real-time vulnerable-road-user safety system and conformance testbed designed around wide-angle (200-degree) fisheye intersection cameras and edge inference.
 
-The system combines fisheye calibration, object detection adapted to fisheye images, ground-plane projection, a decision layer for alerts, and a conformance testbed with paired schematic and simulator videos. The public materials include code, replication scripts, documentation, a simulator, and a companion dataset.
+## Pipeline and Conformance Testbed
+
+- **Fisheye perception and ground-plane projection.** The system pairs intrinsic fisheye camera calibration with fisheye-adapted pedestrian and cyclist detection, projecting image tracks onto a metric ground plane to estimate relative trajectories and time-to-closest-approach. On field recordings under an elevated viaduct, the deployed decision pipeline raises a cyclist-pedestrian collision alert **1.8 s** prior to closest approach.
+- **Scenario conformance evaluation.** To benchmark alerting logic reproducibly across approach geometries and occlusion regimes, the release ships paired schematic and CARLA simulator conformance scenarios alongside replication scripts, documentation, an interactive browser simulator, and a companion Hugging Face dataset.

@@ -1,34 +1,38 @@
 - title: Summary
   type: list
   contents:
-    - Research scientist in physical AI with 8+ years of experience building AI systems that perceive, simulate, and act in the physical world, for real-world, resource-constrained settings where latency and reliability matter.
+    - Member of Technical Staff at Antioch (formerly Associate Research Scientist at Columbia University), with 8+ years of research and engineering in physical AI, high-fidelity simulation, computer vision, and robot learning.
     - >
-      I turn modern AI models into practical systems: sim-to-real transfer with synthetic data and city-scale digital twins, robot learning in Isaac Lab, vision-language and vision-language-action models, LLM post-training, large-scale data collection and annotation, edge inference, object detection, trajectory forecasting, and deployable research software.
+      Core areas: sim-to-real transfer, city-scale digital twins, robot learning in Isaac Lab and MuJoCo-Warp, open-vocabulary perception and 3D detection, vision-language and vision-language-action models, LLM post-training, edge inference, and deployable research software.
 
 - title: Selected Contributions
   type: list
   contents:
-    - "<b>Physical AI and sim-to-real:</b> Built <a href=\"https://mehmetkeremturkcan.com/valdrada/\">Valdrada</a>, a real-time digital twin of New York City that labels every frame with segmentation, depth, and 3D boxes (258 GitHub stars in six weeks), and <a href=\"https://mehmetkeremturkcan.com/g1_patrol/\">G1 Patrol</a>, humanoid navigation through crowded sidewalks trained in Isaac Lab. Boundless synthetic data outperforms CARLA renders for training detectors on real cameras, a sim-to-real gap measured on Constellation (IJCV 2026)."
-    - "<b>Fielded AI systems:</b> Leading multimodal perception projects for sensing models intended to scale across 900+ New York City intersections and CS3's three urban testbeds: <a href=\"https://www.cosmos-lab.org/\">COSMOS PAWR</a> in New York City, <a href=\"https://cait.rutgers.edu/datacity/\">DataCity</a> in New Brunswick, and <a href=\"https://www.mobintel.org/\">FAU MobIntel</a> in West Palm Beach."
-    - "<b>Work at leading venues:</b> Recent work in CVPR, ICML, ACM UIST, ACM/IEEE SEC, IEEE INFOCOM, IEEE PerCom, EDM, IJCV, eLife, and Surgical Endoscopy."
-    - "<b>Publication and systems record:</b> 30+ public publications, preprints, software systems, and datasets spanning urban AI, medical robotics, neuroscience, and education."
-    - "<b>Open-source systems:</b> Built public AI systems including DART and generative-agents with 1,700+ combined GitHub stars."
-    - "<b>Sponsored research:</b> Proposal development, technical reporting, sponsor reviews, and engineering delivery across approximately $30M in institutional research supported by NSF, DARPA, AFOSR, and Con Edison, with additional project support from NVIDIA and EmpireAI."
-    - "<b>Teaching and mentorship:</b> Taught Columbia graduate deep learning courses, mentored Master's, undergraduate, and high school researchers, six of whom went on to Ph.D. programs, and served as the main engineering instructor for the CS3 Research Experience for Teachers in 2024-2026."
+    - "<b>Physical AI, simulation, and robot learning:</b> Built <a href=\"https://mehmetkeremturkcan.com/valdrada/\">Valdrada</a>, an explicit five-borough digital twin of New York City with synchronized segmentation, depth, and 3D boxes; <a href=\"https://mehmetkeremturkcan.com/g1_patrol/\">G1 Patrol</a> and <a href=\"https://mehmetkeremturkcan.com/g1_patrol/sidestep/\">Sidestep</a>, Isaac Lab humanoid/quadruped navigation and a closed-loop benchmark of 15 foundation models; and <a href=\"https://mehmetkeremturkcan.com/projects/boundless/\">Boundless</a> (UE5 synthetic data, +7.8 mAP over CARLA on real cameras, addressing the sim-to-real gap measured on Constellation, IJCV 2026)."
+    - "<b>City-scale perception and civic collaborations:</b> Built <a href=\"https://mehmetkeremturkcan.com/streetnet/\">StreetNet</a> (3.09M verified NYC street assets across 22 classes, 82.3% audited F1) and citywide causal intersection safety analyses (<a href=\"https://zenodo.org/records/24664830\">Squaring the Turn</a>, <a href=\"https://zenodo.org/records/24665068\">Slightly Angled</a>) through two Pilot City grants with Andrew Smyth and NYC DOT, alongside multimodal perception pipelines across 900+ NYC intersections and CS3's three testbeds (<a href=\"https://www.cosmos-lab.org/\">COSMOS PAWR</a>, <a href=\"https://cait.rutgers.edu/datacity/\">DataCity</a>, and <a href=\"https://www.mobintel.org/\">FAU MobIntel</a>)."
+    - "<b>Publications:</b> Papers at CVPR, ICML, ACM UIST, ACM/IEEE SEC (Best Paper Award, 2025), IEEE INFOCOM, USENIX VehicleSec, IEEE PerCom, EDM, IJCV, IEEE T-ITS, eLife, and Surgical Endoscopy."
+    - "<b>Open-source systems:</b> Public software and dataset releases including DART, Valdrada, StreetNet, G1 Patrol, NYC Angled Intersections, and generative-agents, with 2,000+ combined GitHub stars."
+    - "<b>Sponsored research:</b> Proposal development, technical reporting, sponsor reviews, and system engineering across ~$30M in research funded by NSF, DARPA, AFOSR, and Con Edison, plus NYC Pilot City grants and compute support from NVIDIA and EmpireAI."
+    - "<b>Teaching and mentorship:</b> Taught Columbia graduate deep learning courses (2024 EE Distinguished Teaching Award), served as main engineering instructor for the CS3 Research Experience for Teachers (2024-2026), and mentored Master's, undergraduate, and high school researchers, six of whom went on to Ph.D. programs."
 
 - title: Experience
   type: time_table
   contents:
+    - title: Member of Technical Staff
+      institution: Antioch, New York, NY
+      year: 2026 - Present
+      description:
+        - High-fidelity cloud simulation for physical AI, robotics, and autonomy.
     - title: Associate Research Scientist
       institution: Columbia University, Center for Smart Streetscapes and Civil Engineering & Engineering Mechanics
-      year: 2024 - Present
+      year: 2024 - 2026
       description:
-        - Lead large-scale applied ML projects in physical AI and robot learning, real-time urban perception, multimodal sensing, edge AI, vision-language systems, and medical robotics, including surgical world models.
-        - Created DART, a real-time open-vocabulary detector with TensorRT deployment and 790+ GitHub stars; led UrbanOmniDetect, an oral paper at the CVPR 2026 DriveX Workshop with public code, models, and data.
-        - Lead work toward a civic robot system for CS3: Unitree G1 humanoid and B2-W quadruped navigation in dense pedestrian environments, trained in Isaac Lab with PPO teacher-student distillation, domain randomization, and a ROS 2 deployment stack.
-        - Mentored the student first authors of papers at ICML 2025, IEEE INFOCOM 2026, and USENIX VehicleSec 2026, and released public work on distributed VLMs, real-time edge analytics, and medical robotics foundation model datasets.
-        - Designed and led the engineering curriculum for the CS3 Research Experience for Teachers in 2024, 2025, and 2026.
-        - Secured two NVIDIA research grants, with Zoran Kostic in 2025 and Andrew Smyth in 2026, and EmpireAI project support; INRIX x MetroLab Challenge finalist.
+        - Led applied ML projects across urban computer vision, simulation and digital twins, robot learning, edge AI, vision-language models, and medical robotics.
+        - Created DART (real-time open-vocabulary detection, TensorRT FP16, 790+ GitHub stars), Valdrada (five-borough NYC digital twin), StreetNet (city-scale open-vocabulary street asset mapping, 3.09M assets), and G1 Patrol / Sidestep (Isaac Lab humanoid navigation and closed-loop foundation model benchmark); led UrbanOmniDetect (CVPR 2026 DriveX Workshop oral).
+        - Collaborated with Andrew Smyth and NYC DOT through two Pilot City grants (DOT Vision Lab with Catrina Cuadra; Testing the Efficacy of 'Normalizing' Slight-Angled Intersections with Dee Nelson).
+        - Mentored the student first authors of papers at ICML 2025, IEEE INFOCOM 2026, and USENIX VehicleSec 2026, and contributed to Open-H-Embodiment, surgical world models, and monocular surgical kinematics.
+        - Designed and led the engineering curriculum for the CS3 Research Experience for Teachers (2024-2026).
+        - Secured two NVIDIA research grants (with Zoran Kostic in 2025 and Andrew Smyth in 2026) and EmpireAI compute support; INRIX x MetroLab Challenge finalist.
     - title: Postdoctoral Research Scientist
       institution: Columbia University, Electrical Engineering
       year: 2022 - 2024
@@ -131,6 +135,9 @@
 - title: Selected Publications and Public Systems
   type: list
   contents:
+    - "<b>StreetNet: Open-Vocabulary Street Asset Inventories from Panoramas at City Scale</b>. Zenodo preprint, 2026. Public <a href=\"https://github.com/mkturkcan/streetnet\">code</a>, <a href=\"https://huggingface.co/datasets/mehmetkeremturkcan/streetnet-nyc\">NYC asset map</a>, and <a href=\"https://mehmetkeremturkcan.com/streetnet/\">project page</a>."
+    - "<b>Squaring the Turn: Effect and Design of Turn Normalization at New York City Intersections</b> &amp; <b>Slightly Angled: What Makes New York City's Intersections Dangerous</b>. Zenodo preprints and v1.0.0 open dataset, 2026. Public <a href=\"https://github.com/mkturkcan/nyc-angled-intersections\">code and viewers</a>."
+    - "<b>G1 Patrol &amp; Sidestep: A Closed-Loop Benchmark of Foundation Models for Humanoid Navigation Among Pedestrians</b>. Zenodo v1.0.0 release and preprint, 2026. Public <a href=\"https://github.com/mkturkcan/g1_patrol\">code</a> and <a href=\"https://mehmetkeremturkcan.com/g1_patrol/sidestep/\">benchmark</a>."
     - "<b>Constellation Dataset: Benchmarking High-Altitude Object Detection for an Urban Intersection</b>. International Journal of Computer Vision 134(10), 2026."
     - "<b>Calibration-Free View-Agnostic Monocular 3D Object Detection for Urban Scenes</b>. CVPR Workshops 2026."
     - "<b>AI-Powered CPS-Enabled Vulnerable-User-Aware Urban Transportation Digital Twin: Methods and Applications</b>. IEEE Transactions on Intelligent Transportation Systems 27(5), 2026."
@@ -138,7 +145,6 @@
     - "<b>Digital Eyes on the Road: Using Street Cameras to Verify Traffic Integrity and Detect Sybil Attacks at City Scale</b>. USENIX VehicleSec 2026."
     - "<b>Detect Anything in Real Time: From Single-Prompt Segmentation to Multi-Class Detection</b>. DART, arXiv 2026. Public <a href=\"https://github.com/mkturkcan/DART\">code</a> and <a href=\"https://huggingface.co/mehmetkeremturkcan/DART\">models</a>."
     - "<b>Valdrada</b>. A real-time digital twin of New York City compiled from public records, with segmentation, depth, and 3D box labels for every frame and a Python API modeled on CARLA, 2026. Public <a href=\"https://github.com/mkturkcan/valdrada\">code</a> and <a href=\"https://huggingface.co/datasets/mehmetkeremturkcan/valdrada\">data</a>."
-    - "<b>G1 Patrol: Humanoid Navigation in Dense Urban Pedestrian Environments</b>. Training and evaluation in Isaac Lab for the Unitree G1, 2026. Public <a href=\"https://github.com/mkturkcan/g1_patrol\">code</a>."
     - "<b>Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics</b>. arXiv 2026."
     - "<b>Harnessing Floating Car Data, Traffic Camera Observations, and Network Flow Analysis for Traffic Volume Estimation</b>. Discover Civil Engineering 3, 257, 2026."
     - "<b>Newell-Car-Following-Model-Informed Gaussian Process Regression Model for Ultra-Short-Term Arterial Vehicle Trajectory Prediction</b>. Transportation Research Record 2026, to appear."

@@ -12,7 +12,7 @@ img_height: 900
 img_caption: The released UrbanOmniDetect model (YOLO11x-P2) on New York street photos from the TLoNY dataset, with no camera intrinsics and one model for every viewpoint. The bird's-eye view on the right is recovered from the predicted ground corners alone.
 thumb: assets/img/project_thumbnails/urbanomni.webp
 og_image: assets/img/og/urbanomnidetect.jpg
-importance: 2
+importance: 6
 category: featured
 topic: urban perception
 github: https://github.com/mkturkcan/urbanomnidetect
@@ -54,9 +54,9 @@ acknowledgement: >-
   This work began while I was a postdoc in the <a href="https://www.ee.columbia.edu/" target="_blank" rel="noopener noreferrer">Department of Electrical Engineering</a> (<a href="https://www.aidl.ee.columbia.edu/" target="_blank" rel="noopener noreferrer">AIDL Lab</a>) at Columbia University.
 ---
 
-UrbanOmniDetect targets a common deployment bottleneck in V2X and infrastructure sensing: camera intrinsics may be unavailable, imprecise, or drifting. Instead of lifting 2D detections through a calibrated camera model, a single network predicts the eight projected corners of each object's 3D box directly from a raw RGB image, with no intrinsics, depth estimation, or ground-plane priors.
+Monocular 3D detectors typically lift 2D predictions into 3D via known camera intrinsics, making them brittle in V2X and municipal camera deployments where calibration parameters are unavailable, inaccurate, or drift over time. UrbanOmniDetect removes camera calibration entirely: a single network regresses the eight projected 2D vertices of each object's 3D bounding box directly from raw RGB, without intrinsics, depth estimation, or ground-plane assumptions.
 
-The work was presented as an oral paper at the CVPR 2026 DriveX workshop and is paired with UrbanOmniView, a dataset that combines real-world driving data from KITTI, infrastructure camera data from DAIR-V2X, and synthetic data rendered in Unreal Engine 5, which is released as part of the project.
+Presented as an oral paper at the CVPR 2026 DriveX Workshop, the work introduces **UrbanOmniView**, a multi-viewpoint dataset unifying ego-vehicle data (KITTI), elevated infrastructure cameras (DAIR-V2X), and photorealistic Unreal Engine 5 renders.
 
 ## Results
 

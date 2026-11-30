@@ -12,7 +12,7 @@ img_height: 900
 img_caption: Boundless scenes under fog, snow, rain, and night conditions, with automatically exported 3D bounding boxes.
 thumb: assets/img/project_thumbnails/boundless.webp
 og_image: assets/img/og/boundless.jpg
-importance: 7
+importance: 11
 category: urban ai
 topic: synthetic data
 github: https://github.com/mkturkcan/boundless
@@ -54,8 +54,8 @@ acknowledgement: >-
   This work began while I was a postdoc in the <a href="https://www.ee.columbia.edu/" target="_blank" rel="noopener noreferrer">Department of Electrical Engineering</a> (<a href="https://www.aidl.ee.columbia.edu/" target="_blank" rel="noopener noreferrer">AIDL Lab</a>) at Columbia University.
 ---
 
-Boundless is a photorealistic synthetic data pipeline for training object detectors in dense urban streetscapes. It extends the Unreal Engine 5 City Sample into a configurable research system that varies lighting, weather, camera placement, and scene content and computes every 2D and 3D box from the simulation state, replacing large-scale real-world data collection and manual labeling with an automated process.
+Boundless is a photorealistic synthetic data pipeline built on the Unreal Engine 5 City Sample for training urban object detectors without manual annotation. It randomizes lighting, weather (clear, fog, rain, snow, night), camera placement, and traffic density while exporting 2D and 3D bounding boxes directly from the simulation state.
 
-The system connects interactive world building in Unreal Engine with reproducible data pipeline design for applied computer vision. Detectors trained on Boundless data were evaluated on real-world footage from medium-altitude intersection cameras. In this cross-domain setting, a detector trained on Boundless improved mean average precision by 7.8 points over one trained on CARLA data, supporting synthetic data generation as a credible way to train and fine-tune scalable detectors for urban scenes.
+## Cross-Domain Evaluation and Release
 
-The public release includes datasets for two viewpoints, infrastructure cameras mounted above intersections and aerial drones, along with the benchmark code used for evaluation.
+Evaluated zero-shot on real-world medium-altitude intersection footage, a detector trained on Boundless outperforms an equivalent detector trained on CARLA renders by **+7.8 mAP**, closing a substantial fraction of the sim-to-real gap documented in <a href="{{ '/projects/constellation/' | relative_url }}">Constellation</a>. The public release includes datasets for elevated infrastructure (`boundless-i2x`) and aerial drone (`boundless-drone`) viewpoints alongside generation and benchmark code.

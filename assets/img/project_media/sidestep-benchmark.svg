@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="860" viewBox="0 0 1600 860" role="img">
+  <title>Sidestep closed-loop evaluation architecture</title>
+  <desc>Four-stage closed-loop architecture of the Sidestep benchmark linking Isaac Lab procedural NYC street tiles, egocentric observations and optional causal video realism, Predictive Affordance Interface filtering, and paired evaluation of 15 open foundation models against classical planners and RL.</desc>
+  <defs>
+    <clipPath id="c-tile"><rect x="64" y="182" width="284" height="152" rx="10"/></clipPath>
+    <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.045"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#64748b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Clean white editorial canvas -->
+  <rect x="8" y="8" width="1584" height="844" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="48" y="58" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#0f172a">Sidestep: Closed-Loop Humanoid Navigation Benchmark</text>
+  <text x="48" y="84" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#64748b">Identical seeded New York City street episodes comparing 15 open foundation models, classical planners, and sensor-distilled RL</text>
+  <line x1="48" y1="104" x2="1552" y2="104" stroke="#f1f5f9" stroke-width="1.5"/>
+
+  <!-- COL 1: Simulation -->
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="124" width="316" height="536" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  </g>
+  
+    <rect x="64" y="142" width="26" height="24" rx="6" fill="#eef2f6"/>
+    <text x="77" y="158.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">1</text>
+    <text x="100" y="158.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.9" fill="#475569">SIMULATION · ISAAC LAB</text>
+  <image x="64" y="182" width="284" height="152" href="data:image/jpeg;base64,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" clip-path="url(#c-tile)" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="64" y="182" width="284" height="152" rx="10" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="206" y="352" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Procedural NYC street tile (16 m × 10 m)</text>
+  <rect x="64" y="370" width="284" height="42" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="64" y="378" width="4" height="26" rx="2" fill="#64748b"/>
+<text x="80" y="395.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">6 urban topologies · 10 levels</text>
+  <rect x="64" y="422" width="284" height="42" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+<rect x="64" y="430" width="4" height="26" rx="2" fill="#2563eb"/>
+<text x="80" y="447.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Social-force + distracted pedestrians</text>
+  <rect x="64" y="474" width="284" height="42" rx="10" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2"/>
+<rect x="64" y="482" width="4" height="26" rx="2" fill="#7c3aed"/>
+<text x="80" y="499.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">192 paired seeded episodes</text>
+  <rect x="64" y="526" width="284" height="46" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
+<rect x="64" y="534" width="4" height="30" rx="2" fill="#d97706"/>
+<text x="80" y="548" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Unitree G1 humanoid</text>
+<text x="80" y="566" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">37-DoF · 200 Hz physics</text>
+  <rect x="64" y="582" width="284" height="46" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2"/>
+<rect x="64" y="590" width="4" height="30" rx="2" fill="#059669"/>
+<text x="80" y="604" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Frozen 50 Hz locomotion</text>
+<text x="80" y="622" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">Tracks (vₓ, vᵧ, ω) commands</text>
+
+  <!-- COL 2: Observations & Realism Track -->
+  <g filter="url(#card-shadow)">
+    <rect x="404" y="124" width="292" height="360" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  </g>
+  
+    <rect x="420" y="142" width="26" height="24" rx="6" fill="#eef2f6"/>
+    <text x="433" y="158.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">2</text>
+    <text x="456" y="158.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.9" fill="#475569">OBSERVATIONS</text>
+  <rect x="420" y="182" width="260" height="40" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+<rect x="420" y="190" width="4" height="24" rx="2" fill="#2563eb"/>
+<text x="436" y="206.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Egocentric head RGB camera</text>
+  <rect x="420" y="232" width="260" height="40" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="420" y="240" width="4" height="24" rx="2" fill="#64748b"/>
+<text x="436" y="256.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Depth image + 72-sector LiDAR</text>
+  <rect x="420" y="282" width="260" height="40" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="420" y="290" width="4" height="24" rx="2" fill="#64748b"/>
+<text x="436" y="306.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Pedestrian tracks (ideal / mono)</text>
+  <rect x="420" y="332" width="260" height="40" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="420" y="340" width="4" height="24" rx="2" fill="#64748b"/>
+<text x="436" y="356.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Roadway &amp; crosswalk mask</text>
+  <rect x="420" y="382" width="260" height="40" rx="10" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.2"/>
+<rect x="420" y="390" width="4" height="24" rx="2" fill="#e11d48"/>
+<text x="436" y="406.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Goal vector or text instruction</text>
+  <text x="550" y="460" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#64748b" text-anchor="middle">Synchronized per control step (10 Hz)</text>
+
+  <!-- Realism track sub-card -->
+  <rect x="404" y="510" width="292" height="150" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <text x="422" y="538" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#475569">OPTIONAL REALISM TRACK</text>
+  <text x="422" y="564" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Causal photorealistic video</text>
+  <text x="422" y="586" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">Streamed directly in closed loop.</text>
+  <text x="422" y="608" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">PAI-guided VLM success remains</text>
+  <text x="422" y="628" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">statistically equivalent.</text>
+
+  <!-- COL 3: Action Interface + PAI -->
+  <g filter="url(#card-shadow)">
+    <rect x="736" y="124" width="388" height="536" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  </g>
+  
+    <rect x="752" y="142" width="26" height="24" rx="6" fill="#eef2f6"/>
+    <text x="765" y="158.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">3</text>
+    <text x="788" y="158.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.9" fill="#475569">ACTION INTERFACE</text>
+  <rect x="752" y="182" width="356" height="40" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="766" y="206.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Native action tokens or named commands</text>
+  <rect x="752" y="232" width="356" height="40" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
+<rect x="752" y="240" width="4" height="24" rx="2" fill="#d97706"/>
+<text x="768" y="256.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">VLMnav static depth-clear arrows (baseline)</text>
+
+  <!-- Highlighted PAI Box -->
+  <rect x="752" y="288" width="356" height="352" rx="12" fill="#f8fbff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="770" y="315" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1d4ed8">Predictive Affordance Interface (PAI)</text>
+  <text x="770" y="335" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Truncates rays at first predicted conflict (H = 2 s)</text>
+
+  <!-- 4 small input pills -->
+  <rect x="770" y="352" width="74" height="28" rx="7" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.1"/>
+  <text x="807" y="370" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1e3a8a" text-anchor="middle">Depth</text>
+  <rect x="852" y="352" width="74" height="28" rx="7" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.1"/>
+  <text x="889" y="370" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1e3a8a" text-anchor="middle">LiDAR</text>
+  <rect x="934" y="352" width="66" height="28" rx="7" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.1"/>
+  <text x="967" y="370" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1e3a8a" text-anchor="middle">Map</text>
+  <rect x="1008" y="352" width="84" height="28" rx="7" fill="#fff1f2" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="1050" y="370" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#be123c" text-anchor="middle">CV Forecast</text>
+
+  <!-- Vector top-down ray-truncation geometry diagram -->
+  <rect x="770" y="396" width="322" height="170" rx="10" fill="#0f172a"/>
+  <!-- subtle grid -->
+  <line x1="770" y1="452" x2="1092" y2="452" stroke="#1e293b" stroke-width="1"/>
+  <line x1="770" y1="508" x2="1092" y2="508" stroke="#1e293b" stroke-width="1"/>
+  <line x1="931" y1="396" x2="931" y2="566" stroke="#1e293b" stroke-width="1"/>
+  <!-- sidewalk edge -->
+  <line x1="790" y1="396" x2="790" y2="566" stroke="#334155" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- candidate rays from robot at (931, 540) -->
+  <line x1="931" y1="540" x2="848" y2="424" stroke="#34d399" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="931" y1="540" x2="914" y2="462" stroke="#f43f5e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <line x1="931" y1="540" x2="988" y2="430" stroke="#38bdf8" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="931" y1="540" x2="1044" y2="462" stroke="#34d399" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- predicted conflict zone -->
+  <circle cx="914" cy="462" r="22" fill="rgba(244,63,94,0.22)" stroke="#f43f5e" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="888" cy="454" r="6" fill="#f59e0b"/>
+  <path d="M895 456 L911 461" stroke="#f59e0b" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="790" y="428" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#fbbf24" font-weight="600">Pedestrian (t → t+2s)</text>
+  <text x="944" y="458" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#fda4af">sep &lt; 0.6 m</text>
+  <!-- robot marker -->
+  <circle cx="931" cy="540" r="8" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>
+  <text x="931" y="558" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#cbd5e1" text-anchor="middle">G1</text>
+  <text x="1080" y="416" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#38bdf8" text-anchor="end" font-weight="600">Clear ray selected</text>
+
+  <rect x="770" y="580" width="322" height="44" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="931" y="599" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e3a8a" text-anchor="middle">Prompt carries per-option clear distance</text>
+  <text x="931" y="616" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#3b82f6" text-anchor="middle">Lifts 9 of 10 VLMs without retraining (up to +26 pp)</text>
+
+  <!-- COL 4: Decision Maker -->
+  <g filter="url(#card-shadow)">
+    <rect x="1164" y="124" width="388" height="536" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  </g>
+  
+    <rect x="1180" y="142" width="26" height="24" rx="6" fill="#eef2f6"/>
+    <text x="1193" y="158.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">4</text>
+    <text x="1216" y="158.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.9" fill="#475569">CONTROLLERS (33 CONFIGS)</text>
+  <text x="1180" y="190" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#2563eb">FOUNDATION MODELS (15)</text>
+  <rect x="1180" y="202" width="356" height="56" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+<rect x="1180" y="210" width="4" height="40" rx="2" fill="#2563eb"/>
+<text x="1196" y="224" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Navigation &amp; VLA Models</text>
+<text x="1196" y="242" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">EgoActor-8B · InternVLA-N1 · LightNav-0 · CityWalker</text>
+  <rect x="1180" y="268" width="356" height="56" rx="10" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+<rect x="1180" y="276" width="4" height="40" rx="2" fill="#4f46e5"/>
+<text x="1196" y="290" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Embodied Reasoning Models</text>
+<text x="1196" y="308" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">MiMo-Embodied-7B · Embodied-R1.5-8B · UnifoLM-ER</text>
+  <rect x="1180" y="334" width="356" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<rect x="1180" y="342" width="4" height="40" rx="2" fill="#1d4ed8"/>
+<text x="1196" y="356" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">General Vision-Language Models</text>
+<text x="1196" y="374" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">Qwen3.5 (9–122B) · Qwen3.8-27B · Gemma 4 31B</text>
+  <rect x="1180" y="400" width="356" height="40" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="1180" y="408" width="4" height="24" rx="2" fill="#64748b"/>
+<text x="1196" y="424.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Game agent: GameScaling-9B</text>
+
+  <text x="1180" y="468" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#059669">REFERENCE CONTROLLERS</text>
+  <rect x="1180" y="480" width="356" height="56" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2"/>
+<rect x="1180" y="488" width="4" height="40" rx="2" fill="#059669"/>
+<text x="1196" y="502" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Rules &amp; Classical Planners</text>
+<text x="1196" y="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">Blind seeker · Fixed rule · DWA · ORCA · Route-ORCA</text>
+  <rect x="1180" y="546" width="356" height="56" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2"/>
+<rect x="1180" y="554" width="4" height="40" rx="2" fill="#059669"/>
+<text x="1196" y="568" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Sensor-Distilled RL Policies</text>
+<text x="1196" y="586" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">Privileged teacher · Onboard LiDAR · Depth camera</text>
+  <text x="1358" y="636" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Evaluated episode-for-episode on identical seeds</text>
+
+  <!-- Main horizontal arrows -->
+  <line x1="364" y1="304" x2="398" y2="304" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="696" y1="304" x2="730" y2="304" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="1124" y1="304" x2="1158" y2="304" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>
+  <!-- Optional realism dashed connectors -->
+  <line x1="550" y1="484" x2="550" y2="504" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <path d="M 696 585 L 730 585" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+
+  <!-- Closed-loop feedback path -->
+  <path d="M 1358 660 L 1358 702 Q 1358 712 1348 712 L 216 712 Q 206 712 206 702 L 206 666" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <rect x="546" y="698" width="512" height="28" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="802" y="716.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">Closed-loop velocity command (vₓ, vᵧ, ω) · physics pauses during inference</text>
+
+  <!-- Bottom Evaluation Bar -->
+  <rect x="48" y="748" width="1504" height="76" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="74" y="791" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.8" fill="#0f172a">EVALUATION</text>
+  <rect x="214" y="762" width="412" height="48" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="214" y="770" width="4" height="32" rx="2" fill="#2563eb"/>
+<text x="230" y="784" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Episode outcomes</text>
+<text x="230" y="802" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">Goal reached · Pedestrian/structure contact · Roadway · Timeout</text>
+  <rect x="644" y="762" width="434" height="48" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="644" y="770" width="4" height="32" rx="2" fill="#d97706"/>
+<text x="660" y="784" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Diagnostic probes &amp; attribution</text>
+<text x="660" y="802" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">FOV &amp; closing-speed attribution · Resolution-IV factorial ablation</text>
+  <rect x="1096" y="762" width="436" height="48" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="1096" y="770" width="4" height="32" rx="2" fill="#059669"/>
+<text x="1112" y="784" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Stress tests &amp; statistical rigor</text>
+<text x="1112" y="802" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" fill="#475569">Onboard monocular tracking · 2× crowd density · 95% Wilson CIs</text>
+</svg>

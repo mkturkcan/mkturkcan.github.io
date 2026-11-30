@@ -8,11 +8,19 @@ nav: true
 nav_order: 3.5
 ---
 
-Counts and positions are as of October 2026, and every item links to its original source.
+Counts and positions are as of November 2026, and every item links to its original source.
 
 ## Recognition
 
 <div class="cv-rows">
+  <div class="cv-row">
+    <div class="cv-row-date">2026</div>
+    <div class="cv-row-body">
+      <h3 class="cv-row-title">NYC Pilot City Seed Grants (2 Projects)</h3>
+      <p class="cv-row-meta">Columbia&ndash;NYC DOT collaborations with Andrew Smyth: <em>DOT Vision Lab</em> (with Catrina Cuadra) and <em>Testing the Efficacy of 'Normalizing' Slight-Angled Intersections</em> (with Dee Nelson)</p>
+      <p class="cv-row-links"><a href="https://www.nyc.gov/mayors-office/news/2026/11/pilot-city--mayor-mamdani-pairs-city-workers-and-researchers-fro" target="_blank" rel="noopener noreferrer">NYC Mayor's Office</a><a href="https://www.pilot.city/ongoing-projects" target="_blank" rel="noopener noreferrer">Pilot City</a><a href="{{ '/projects/streetnet/' | relative_url }}">StreetNet</a><a href="{{ '/projects/nyc-angled-intersections/' | relative_url }}">Angled Intersections</a></p>
+    </div>
+  </div>
   <div class="cv-row">
     <div class="cv-row-date">2026</div>
     <div class="cv-row-body">

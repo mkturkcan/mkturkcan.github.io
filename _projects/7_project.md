@@ -11,7 +11,7 @@ img_height: 900
 img_caption: A real run of the bubble sort demo on the 155 × 1024 model. The C program compiles to 49 instructions from the 21-opcode ISA, held in the state tensor, shown here after 16 forward passes with the program counter at SUB 37, 36. Each pass through the eight fixed-weight layers executes one instruction, and the sort finishes after 486 passes.
 thumb: assets/img/project_thumbnails/loom.webp
 og_image: assets/img/og/loom.jpg
-importance: 10
+importance: 14
 category: language systems
 topic: neural systems
 github: https://github.com/mkturkcan/Loom
@@ -48,6 +48,9 @@ keywords:
   - Client-side demos
 ---
 
-Loom explores a training-free neural computer built as a looped transformer with analytically derived weights that can execute compiled programs inside a fixed architecture.
+Loom is a training-free neural computer implemented as a fixed-weight looped transformer whose weights are derived analytically from a 21-opcode instruction set architecture (ISA). Compiled C programs execute directly inside a single recurrent state tensor, one instruction per forward pass.
 
-The public release connects systems research to usable artifacts. It includes a C-to-ISA compilation path, ONNX exports, Hugging Face model assets, WebGPU browser demos, FPGA verification, and a large regression test suite for validating programs under the same fixed-weight computational model.
+## Architecture and Verification
+
+- **Bipolar state tensor and 8-layer instruction cycle.** Program instructions, memory, scratchpad registers, program counter (PC), position codes, and address tags reside inside a single fixed-size bipolar state tensor (`-1, 0, +1`), scaled across three configurations from `146 × 512` (8 MB) to `164 × 2048` (28 MB). Each forward pass traverses eight analytical layers: PC instruction fetch (`L1`), 3-head operand read and opcode-gated decode (`L2`), indirect memory read (`L3`), single-layer borrow-chain subtraction (`L4`), attention-based memory write (`L5`), merged branch condition and PC increment (`L6`), branch multiplexing (`L7`), and bipolar snap error correction (`L8`).
+- **Compilation, execution, and hardware verification.** A C-to-ISA compiler targets the 21-opcode instruction set (arithmetic, bitwise, indirect memory, and control flow). Models export to ONNX for client-side WebGPU browser execution, have been verified on a Xilinx Alveo U200 FPGA, and are validated by 140+ regression tests.

@@ -1,6 +1,32 @@
 profile: mkturkcan
 
 repositories:
+  - name: StreetNet
+    project: /projects/streetnet/
+    paper: https://zenodo.org/records/24665400
+    github: https://github.com/mkturkcan/streetnet
+    huggingface: https://huggingface.co/datasets/mehmetkeremturkcan/streetnet-nyc
+    description: Training-free open-vocabulary pipeline for city-scale georeferenced street asset inventories from street-level panoramas using SAM 3.1, Mask2Former, MoGe-3, and SigLIP 2.
+    tags: [Open Vocabulary, Mapping, PyTorch]
+  - name: NYC Angled Intersections
+    project: /projects/nyc-angled-intersections/
+    paper: https://zenodo.org/records/24665710
+    github: https://github.com/mkturkcan/nyc-angled-intersections
+    huggingface: https://huggingface.co/datasets/mehmetkeremturkcan/nyc-angled-intersections
+    description: Citywide inventory of 1,502 NYC shallow-angle forks, 2008-2024 aerial inventory of 1,551 modified obtuse-turn throats, interactive viewers, and painted-island turn normalization designs.
+    tags: [Urban Safety, Causal Inference, GIS]
+  - name: G1 Patrol & Sidestep
+    project: /projects/g1-patrol/
+    paper: https://zenodo.org/records/24660481
+    github: https://github.com/mkturkcan/g1_patrol
+    description: Unitree G1 humanoid and B2-W quadruped navigation in procedural NYC streets (Isaac Lab 3.0), paired with Sidestep, a closed-loop benchmark of 15 open foundation models among pedestrians.
+    tags: [Isaac Lab, Humanoid, Robot Learning]
+  - name: Valdrada
+    project: /projects/valdrada/
+    github: https://github.com/mkturkcan/valdrada
+    huggingface: https://huggingface.co/datasets/mehmetkeremturkcan/valdrada
+    description: Explicit five-borough New York City digital twin compiled from public municipal records with synchronized segmentation, depth, 3D boxes, and a CARLA-style Python API.
+    tags: [WebGL2, Digital Twin, Simulation]
   - name: DART
     project: /projects/dart/
     paper: https://arxiv.org/abs/2603.11441
@@ -8,15 +34,6 @@ repositories:
     huggingface: https://huggingface.co/mehmetkeremturkcan/DART
     description: Real-time open-vocabulary detection using shared frontier model backbones, batched decoding, distillation, and TensorRT.
     tags: [PyTorch, TensorRT, Open Vocabulary]
-  - name: Valdrada
-    github: https://github.com/mkturkcan/valdrada
-    huggingface: https://huggingface.co/datasets/mehmetkeremturkcan/valdrada
-    description: Real-time digital twin of New York City compiled from public records. It simulates traffic and pedestrians, labels every frame with segmentation, depth, and 3D boxes, and has a Python API modeled on CARLA.
-    tags: [WebGL2, Digital Twin, Simulation]
-  - name: G1 Patrol
-    github: https://github.com/mkturkcan/g1_patrol
-    description: Unitree G1 humanoid navigation through crowded sidewalks, crosswalks, and construction zones modeled on New York City streets, trained in Isaac Lab with teacher-student distillation to lidar and depth policies.
-    tags: [Isaac Lab, Humanoid, Robot Learning]
   - name: UrbanOmniDetect
     project: /projects/urbanomnidetect/
     paper: https://openaccess.thecvf.com/CVPR2026_workshops/DriveX

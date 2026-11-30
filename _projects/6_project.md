@@ -11,7 +11,7 @@ img_height: 900
 img_caption: "FlyBrainLab's NeuroMynerva workspace reaches the FFBO servers through the FlyBrainLab Client and the FFBO Processor, a Crossbar.io router. Bottom: four circuits built with English queries, with their connectivity matrices, from Figure 3 of the eLife paper."
 thumb: assets/img/project_thumbnails/flybrainlab.webp
 og_image: assets/img/og/flybrainlab.jpg
-importance: 12
+importance: 16
 category: open platforms
 topic: research platform
 github: https://github.com/FlyBrainLab/FlyBrainLab
@@ -46,10 +46,11 @@ keywords:
   - 3D visualization
 ---
 
-FlyBrainLab is an open-source platform for exploring, querying, visualizing, and simulating fruit fly brain circuits at connectome and synaptome scale.
+FlyBrainLab is an open-source computational neuroscience platform for querying, visualizing, and simulating *Drosophila* brain circuits at connectome and synaptome scale (*eLife* 2021; *Frontiers in Neuroinformatics* 2022).
 
-The <a href="https://elifesciences.org/articles/62362" target="_blank" rel="noopener noreferrer">eLife</a> and <a href="https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2022.853098/full" target="_blank" rel="noopener noreferrer">Frontiers</a> contribution statements document my role in co-conceiving FlyBrainLab's architecture and developing the platform, its user and utility libraries, validation workflows, visualizations, comparative circuit models, NeuroNLP++, and the FeedbackCircuits library.
+## Architecture
 
-FlyBrainLab can be understood as an early incarnation of the AI research workbenches now emerging around LLMs. Its NeuroNLP++ interface accepted free-form scientific questions and coordinated access to published research, programmable ontologies, and structured connectome data, then connected the results to executable graph queries, GPU simulations, and interactive 3D visualizations. This system shape closely resembles tools such as <a href="https://www.anthropic.com/news/claude-science-ai-workbench" target="_blank" rel="noopener noreferrer">Claude Science</a>, with a natural language interface spanning literature, domain databases, computation, and scientific artifacts. FlyBrainLab predated modern general-purpose LLMs, so its language layer instead combined knowledge bases built on ontologies, entity retrieval linked to the literature, dense passage retrieval, and biomedical BERT question answering. Building it gave me direct experience with many of the same grounding, retrieval, tool integration, and provenance problems that define current agentic research systems.
+- **NeuroMynerva and FFBO Processor.** A TypeScript/JupyterLab workspace (`NeuroMynerva`) couples 3D morphology rendering (`NeuroNLP`), interactive circuit diagrams (`NeuroGFX`), and Python notebooks to backend servers over Crossbar.io WAMP RPCs (`FFBO Processor`).
+- **NeuroArch, NeuroNLP++, and Neurokernel.** Connectomic, genetic, and electrophysiology datasets (Hemibrain, FlyCircuit, Larva L1EM, Medulla 7 Column, FlyLight, DoOR) live in an OrientDB graph database (`NeuroArch`). `NeuroNLP++` translates free-form English queries into executable graph queries over programmable ontologies, literature links, dense passage retrieval, and biomedical BERT QA; retrieved circuits compile directly to GPU execution via `Neurokernel`.
 
-The platform combined a TypeScript/JupyterLab front end, a NeuroArch graph database on OrientDB, RPC APIs, and large-scale connectome and synaptome querying with the simulation and visualization stack.
+As documented in the <a href="https://elifesciences.org/articles/62362" target="_blank" rel="noopener noreferrer"><em>eLife</em></a> and <a href="https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2022.853098/full" target="_blank" rel="noopener noreferrer"><em>Frontiers</em></a> author contribution statements, I co-conceived FlyBrainLab's architecture and developed the core platform, user and utility libraries, validation workflows, visualizations, comparative circuit models, NeuroNLP++, and the FeedbackCircuits library.

@@ -202,7 +202,7 @@ I also co-taught Columbia Video Network's VOAI 0003E: Neural Networks and Deep L
     <div>
       <span class="teaching-eyebrow">February 5, 2026&emsp;Columbia University</span>
       <h3>From Sensors to Systems: Real-Time Traffic Analysis for Faster Decision-Making</h3>
-      <p>Panelist at the CS3 Innovation Summit, discussing how camera, mobility, and model outputs become operational urban intelligence.</p>
+      <p>Panelist at the CS3 Innovation Summit on calibrating city-scale traffic models from public camera feeds and mobility probe data.</p>
       <p><a href="https://cs3-erc.org/event/innovation-summit-2026/">Event</a>&emsp;<a href="https://www.engineering.columbia.edu/about/news/how-ai-improving-daily-life-cities">Columbia Engineering coverage</a>&emsp;<a href="{{ '/assets/pdf/archive/cs3-innovation-summit-2026.pdf' | relative_url }}">local event archive</a></p>
     </div>
   </article>

@@ -10,7 +10,7 @@ img_height: 900
 img_caption: "A moment from the COSMOS testbed camera at Amsterdam Avenue and West 120th Street, with danger zones recomputed for this figure: each moving vehicle's footprint swept along its predicted path for the next 2 seconds, and a pedestrian inside one. Phones compare their own position against the zones locally, so no personal data leaves the device. Bottom: per-frame latency of the edge pipeline on an NVIDIA A100, from Table 3 of the paper."
 thumb: assets/img/project_thumbnails/pave.webp
 og_image: assets/img/og/pave-urban-safety.jpg
-importance: 4
+importance: 8
 category: urban ai
 topic: edge ai
 related_publications: ghasemi2025realtime
@@ -38,6 +38,10 @@ keywords:
   - City-scale sensing
 ---
 
-Urban safety analytics such as PAVE combine street camera perception, edge computing, and end device alerts to support real-time pedestrian safety while preserving privacy.
+PAVE is an edge-assisted intersection safety system that computes short-horizon vehicle danger zones from elevated street cameras and delivers collision warnings to pedestrians' mobile devices without uploading user location data. The ACM/IEEE SEC 2025 paper received the Best Paper Award.
 
-The SEC 2025 paper received a Best Paper Award and demonstrates a scalable architecture for processing live video feeds, detecting pedestrians and vehicles, predicting vehicle trajectories, and sending anonymized danger zone information to end-user devices.
+## System and Field Evaluation
+
+- **Low-latency edge analytics.** Live 4K video from the COSMOS testbed camera at Amsterdam Avenue and West 120th Street is decoded, cropped to the intersection ROI, detected, and tracked on an edge NVIDIA A100 in **7.6 ms** (YOLOv8s), **10.6 ms** (YOLOv8m), or **14.2 ms** (YOLOv8x) per frame.
+- **Privacy-preserving local alert matching.** Each moving vehicle's footprint is projected onto the ground plane and swept along its predicted 2 s trajectory. The edge server broadcasts only compact anonymized danger-zone polygons over MQTT; each pedestrian's phone compares those zones locally against its own UWB-refined position (~20 cm accuracy), keeping personal trajectories strictly on device.
+- **Live field trials.** Across 24 live trials in rain on the COSMOS testbed, warnings reached phones **0.2 to 0.94 s** (mean 0.6 s) before the vehicle entered the pedestrian's zone, bounded primarily by ~0.7 s camera streaming latency (~1.6 s projected lead time with low-latency cameras).

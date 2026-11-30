@@ -8,7 +8,7 @@ nav: true
 nav_order: 4
 ---
 
-I publish research software, models, and datasets with the implementation, evaluation, deployment notes, and documentation needed to understand and reuse them.
+Open-source implementations, pretrained weights, benchmarks, and datasets from my research.
 
 <div class="open-source-grid">
   {% for repository in site.data.repositories.repositories %}
