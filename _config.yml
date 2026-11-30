@@ -8,12 +8,12 @@ middle_name: Kerem
 last_name: Turkcan
 email: mkt2126@columbia.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Research scientist at Columbia University working on physical AI: sim-to-real transfer, city-scale digital twins, robot learning, and vision-language models for cities and medicine.
+  Member of Technical Staff at Antioch working on physical AI: high-fidelity simulation, sim-to-real transfer, urban perception, robot learning, and medical robotics.
 footer_text:
 keywords: physical AI, robot learning, sim-to-real transfer, digital twins, vision-language models, vision-language-action models, large language models, computer vision, edge AI, smart cities, medical robotics
-job_title: Associate Research Scientist
-affiliation_name: Columbia University
-affiliation_url: https://www.columbia.edu/
+job_title: Member of Technical Staff
+affiliation_name: Antioch
+affiliation_url: https://antioch.com/
 profile_image: /assets/img/prof_pic.webp
 knows_about:
   - Physical AI
@@ -112,7 +112,7 @@ osf_id: # your OSF ID
 research_gate_profile: # your profile on ResearchGate
 scopus_id: 57210882705 # your profile on Scopus
 blogger_url: # your blogger URL
-work_url: https://cs3-erc.org/directory/mehmet-kerem-turkcan-2/ # work page URL
+work_url: https://antioch.com/ # work page URL
 keybase_username: # your keybase user name
 wikidata_id: # your wikidata id
 wikipedia_id: # your wikipedia id (Case sensitive)
