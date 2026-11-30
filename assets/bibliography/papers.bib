@@ -627,3 +627,66 @@
   preview={ducb.webp},
   doi={10.48550/arXiv.2610.06329}
 }
+
+@misc{turkcan2026streetnet,
+  abbr={Zenodo},
+  title={StreetNet: Open-Vocabulary Street Asset Inventories from Panoramas at City Scale},
+  author={Turkcan, Mehmet Kerem},
+  year={2026},
+  month={November},
+  abstract={Municipal agencies manage millions of street assets, including signs, signals, hydrants, curb ramps, and trees, yet field surveys are costly and quickly grow stale. We present StreetNet, a training-free pipeline that builds georeferenced street asset inventories directly from street-level panoramas. Assets are specified via natural-language prompts and segmented with SAM 3.1, complemented by Mask2Former for low-relief road-surface assets and street-scene semantics. Each detection is localized independently from a single panorama by combining zero-ground-truth road-plane self-calibrated monocular geometry (MoGe-3) with ground-plane intersection, automatically switching to vehicle-masked depth when parked cars hide an object's base. Multi-view observations are fused via bounded clustering, anisotropic refinement, occlusion-aware support, zero-GIS spatial context priors, and zero-shot multi-distractor SigLIP 2 verification. Evaluated on surveyed New York City municipal inventories after NAD83(2011)-to-ITRF2020 datum alignment, StreetNet reaches 0.57 F1 at 3 m, outperforming projection, triangulation, and ground-plane fusion baselines by 13.1 F1 points. A strictly label-blind visual audit using Qwen3.8-27B confirms 85.1% Rogan-Gladen-adjusted macro precision and 82.3% real-world F1 on curb-surveyed inventories, scaling across all five boroughs of New York City in roughly five days on four GPUs.},
+  selected={true},
+  preview={streetnet.webp},
+  doi={10.5281/zenodo.24665400},
+  html={https://zenodo.org/records/24665400},
+  website={https://mehmetkeremturkcan.com/streetnet/},
+  code={https://github.com/mkturkcan/streetnet},
+  dataset={https://huggingface.co/datasets/mehmetkeremturkcan/streetnet-nyc}
+}
+
+@misc{turkcan2026squaring,
+  abbr={Zenodo},
+  title={Squaring the Turn: Effect and Design of Turn Normalization at New York City Intersections},
+  author={Turkcan, Mehmet Kerem},
+  year={2026},
+  month={November},
+  abstract={At skewed intersections, vehicles turning onto an obliquely joining street follow wide, high-speed trajectories across elongated pedestrian crossings. We harmonize municipal turn-calming records across New York City, attach each installation to its turning movement, and estimate turn-specific causal effects from over a decade of police-reported injury crashes using two-way fixed-effects Poisson models with within-site non-turning negative controls. Left-turn treatments reduce left-turn pedestrian casualties by 28% (19 to 35), scaling with modeled fastest-path speed reductions (elasticity 0.95) and concentrating at square turns (-32%) rather than skewed turns (-4%). A citywide 2008--2024 aerial orthoimagery inventory of all obtuse-turn throats reveals 37% of modified throats are absent from municipal records and yield no statistically significant casualty reduction (0%; 95% CI: -39 to +64). We formulate a geometric optimization algorithm deriving field-constructible 2--3 line smoothed-corner painted-island layouts feasible across 91% of NYC's obtuse turns, reducing median fastest-path speed from 34.5 to 20.3 km/h (predicted 40% reduction in left-turn pedestrian casualties).},
+  selected={false},
+  preview={squaring.webp},
+  doi={10.5281/zenodo.24664830},
+  html={https://zenodo.org/records/24664830},
+  website={https://mehmetkeremturkcan.com/nyc-angled-intersections/},
+  code={https://github.com/mkturkcan/nyc-angled-intersections},
+  dataset={https://huggingface.co/datasets/mehmetkeremturkcan/nyc-angled-intersections}
+}
+
+@misc{turkcan2026slightlyangled,
+  abbr={Zenodo},
+  title={Slightly Angled: What Makes New York City's Intersections Dangerous},
+  author={Turkcan, Mehmet Kerem},
+  year={2026},
+  month={November},
+  abstract={Analyzing five years of KABCO-graded crashes (2021--2025) across all at-grade intersections in New York City, we introduce an interpretable negative-binomial scorecard that explains 60% of Poisson deviance under spatially blocked cross-validation (vs. 64% for gradient-boosted trees, recovering 70% of the gamma-Poisson noise ceiling) and isolates a 3.6x geometric risk spread holding exposure fixed. Contrary to rural Highway Safety Manual skew penalties, acute corner angles associate monotonically with fewer urban crashes (45% fewer injury crashes at <=30 degrees). Causal panel estimators across nine dated municipal treatments quantify reductions for all-way stops (-42%), new signals (-24%), turn calming, and leading pedestrian intervals. Dedicated models across all 1,502 shallow-angle forks citywide show setting branch crosswalks back beyond the gore reduces pedestrian-injury crashes by 39%, and eight citywide design rules project annual reductions of 17.3% in injury crashes and 25.5% in fatal or serious-injury crashes.},
+  selected={false},
+  preview={slightlyangled.webp},
+  doi={10.5281/zenodo.24665068},
+  html={https://zenodo.org/records/24665068},
+  website={https://mehmetkeremturkcan.com/nyc-angled-intersections/},
+  code={https://github.com/mkturkcan/nyc-angled-intersections},
+  dataset={https://huggingface.co/datasets/mehmetkeremturkcan/nyc-angled-intersections}
+}
+
+@misc{turkcan2026sidestep,
+  abbr={Zenodo},
+  title={Sidestep: A Closed-Loop Benchmark of Foundation Models for Humanoid Navigation Among Pedestrians},
+  author={Turkcan, Mehmet Kerem},
+  year={2026},
+  month={November},
+  abstract={We introduce Sidestep, a closed-loop benchmark in which 15 open foundation models across specialized navigation, vision-language-action, embodied reasoning, and general vision-language architectures steer a simulated Unitree G1 humanoid through procedural New York City streets in Isaac Lab, paired episode-for-episode against classical planners (DWA, ORCA, Route-ORCA) and sensor-distilled RL policies. Specialized navigation models reach 5--14% goal-track success, trailing a blind goal seeker (19%). General VLMs localize pedestrians and classify walking direction well above chance yet fail predominantly via pedestrian collisions. Filtering candidate actions with a 2 s constant-velocity Predictive Affordance Interface (PAI) without retraining improves nine of ten models by up to +26 percentage points (lifting Gemma 4 31B from 34% to 62%). Classical planners and RL still lead under ideal perception, though their margins vanish under onboard monocular tracking and doubled crowd density; streaming causal photorealistic video transfers into the closed loop preserves these conclusions.},
+  selected={true},
+  preview={sidestep.webp},
+  doi={10.5281/zenodo.24660481},
+  html={https://zenodo.org/records/24660481},
+  website={https://mehmetkeremturkcan.com/g1_patrol/sidestep/},
+  code={https://github.com/mkturkcan/g1_patrol}
+}
